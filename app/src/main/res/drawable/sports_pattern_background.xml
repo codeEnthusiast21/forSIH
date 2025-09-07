@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="400dp"
+    android:height="400dp"
+    android:viewportWidth="400"
+    android:viewportHeight="400">
+
+    <!-- Sports equipment pattern -->
+    <group android:alpha="0.1">
+        <!-- Soccer balls -->
+        <path
+            android:pathData="M50,50 m-20,0 a20,20 0,1,1 40,0 a20,20 0,1,1 -40,0"
+            android:fillColor="@color/white" />
+
+        <path
+            android:pathData="M150,80 m-15,0 a15,15 0,1,1 30,0 a15,15 0,1,1 -30,0"
+            android:fillColor="@color/white" />
+
+        <path
+            android:pathData="M250,120 m-18,0 a18,18 0,1,1 36,0 a18,18 0,1,1 -36,0"
+            android:fillColor="@color/white" />
+
+        <!-- Basketball hoops -->
+        <path
+            android:pathData="M100,200 L130,200 M100,200 Q90,190 100,180 M130,200 Q140,190 130,180"
+            android:strokeColor="@color/white"
+            android:strokeWidth="3"
+            android:fillColor="@android:color/transparent" />
+
+        <path
+            android:pathData="M300,250 L330,250 M300,250 Q290,240 300,230 M330,250 Q340,240 330,230"
+            android:strokeColor="@color/white"
+            android:strokeWidth="3"
+            android:fillColor="@android:color/transparent" />
+
+        <!-- Track lines -->
+        <path
+            android:pathData="M0,300 Q100,280 200,300 Q300,320 400,300"
+            android:strokeColor="@color/white"
+            android:strokeWidth="2"
+            android:fillColor="@android:color/transparent" />
+
+        <path
+            android:pathData="M0,350 Q100,330 200,350 Q300,370 400,350"
+            android:strokeColor="@color/white"
+            android:strokeWidth="2"
+            android:fillColor="@android:color/transparent" />
+    </group>
+</vector>

@@ -1,24 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="purple_200">#FFBB86FC</color>
-    <color name="purple_500">#FF6200EE</color>
-    <color name="purple_700">#FF3700B3</color>
-    <color name="teal_200">#FF03DAC5</color>
-    <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <!-- Light Theme Colors -->
+    <color name="sports_primary_light">#FF1565C0</color>
+    <color name="sports_primary_variant_light">#FF0D47A1</color>
+    <color name="sports_secondary_light">#FFFF7043</color>
+    <color name="sports_secondary_variant_light">#FFE64A19</color>
 
-    <!-- Custom Colors -->
-    <color name="primary_blue">#2196F3</color>
-    <color name="primary_dark_blue">#1976D2</color>
-    <color name="accent_orange">#FF9800</color>
-    <color name="success_green">#4CAF50</color>
-    <color name="warning_yellow">#FFC107</color>
-    <color name="error_red">#F44336</color>
-    <color name="light_gray">#F5F5F5</color>
-    <color name="medium_gray">#9E9E9E</color>
-    <color name="dark_gray">#616161</color>
-    <color name="card_background">#FFFFFF</color>
-    <color name="gradient_start">#2196F3</color>
-    <color name="gradient_end">#21CBF3</color>
+    <!-- Dark Theme Colors -->
+    <color name="sports_primary_dark">#FF42A5F5</color>
+    <color name="sports_primary_variant_dark">#FF1E88E5</color>
+    <color name="sports_secondary_dark">#FFFF8A65</color>
+    <color name="sports_secondary_variant_dark">#FFFF7043</color>
+
+    <!-- Background Colors Light -->
+    <color name="sports_background_light">#FFF8F9FA</color>
+    <color name="sports_surface_light">#FFFFFFFF</color>
+    <color name="sports_surface_variant_light">#FFF3E5F5</color>
+
+    <!-- Background Colors Dark -->
+    <color name="sports_background_dark">#FF121212</color>
+    <color name="sports_surface_dark">#FF1E1E1E</color>
+    <color name="sports_surface_variant_dark">#FF2D2D2D</color>
+
+    <!-- Text Colors Light -->
+    <color name="sports_text_primary_light">#FF212121</color>
+    <color name="sports_text_secondary_light">#FF757575</color>
+    <color name="sports_text_hint_light">#FFBDBDBD</color>
+
+    <!-- Text Colors Dark -->
+    <color name="sports_text_primary_dark">#FFFFFFFF</color>
+    <color name="sports_text_secondary_dark">#FFB3B3B3</color>
+    <color name="sports_text_hint_dark">#FF666666</color>
+
+    <!-- Status Colors (same for both themes) -->
+    <color name="victory_gold">#FFFFD700</color>
+    <color name="silver_medal">#FFC0C0C0</color>
+    <color name="bronze_medal">#FFCD7F32</color>
+    <color name="success_green">#FF43A047</color>
+    <color name="energy_red">#FFE53935</color>
+    <color name="power_purple">#FF8E24AA</color>
+    <color name="warning_yellow">#FFFFCC02</color>
+
+    <!-- Gradient Colors Light -->
+    <color name="gradient_start_light">#FF1565C0</color>
+    <color name="gradient_middle_light">#FF1976D2</color>
+    <color name="gradient_end_light">#FF42A5F5</color>
+
+    <!-- Gradient Colors Dark -->
+    <color name="gradient_start_dark">#FF42A5F5</color>
+    <color name="gradient_middle_dark">#FF1E88E5</color>
+    <color name="gradient_end_dark">#FF1565C0</color>
+
+    <!-- Basic Colors -->
+    <color name="white">#FFFFFFFF</color>
+    <color name="black">#FF000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Aliases for backward compatibility (MISSING COLORS ADDED) -->
+    <color name="primary_blue">@color/sports_primary_light</color>
+    <color name="primary_dark_blue">@color/sports_primary_variant_light</color>
+    <color name="accent_orange">@color/sports_secondary_light</color>
+    <color name="light_gray">@color/sports_background_light</color>
+    <color name="medium_gray">#FF757575</color>
+    <color name="dark_gray">#FF212121</color>
+    <color name="card_background">@color/sports_surface_light</color>
+
+    <!-- MISSING GRADIENT COLORS -->
+    <color name="gradient_start">@color/gradient_start_light</color>
+    <color name="gradient_end">@color/gradient_end_light</color>
+
+    <!-- MISSING ERROR COLOR -->
+    <color name="error_red">@color/energy_red</color>
 </resources>

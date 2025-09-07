@@ -1,5 +1,7 @@
 <resources>
-    <string name="app_name">SAI Fitness Assessment</string>
+    <string name="app_name">SIH Fitness Assessment</string>
+
+    <!-- Navigation -->
     <string name="dashboard">Dashboard</string>
     <string name="assessments">Assessments</string>
     <string name="leaderboard">Leaderboard</string>
@@ -20,7 +22,7 @@
     <string name="select_test">Select a test to begin</string>
     <string name="record_video">Record Video</string>
     <string name="analyzing">Analyzing...</string>
-    <string name="cheat_detection">Cheat Detection: Active</string>
+    <string name="cheat_detection">AI Cheat Detection: Active</string>
 
     <!-- Leaderboard -->
     <string name="top_performers">Top Performers</string>
@@ -36,4 +38,10 @@
     <string name="assessment_camps">Assessment Camps</string>
     <string name="certified_coaches">Certified Coaches</string>
     <string name="area_wise_camps">Area-wise Camps</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_title">SIH FITNESS</string>
+    <string name="splash_subtitle">ASSESSMENT</string>
+    <string name="splash_tagline">🏆 Train • Assess • Excel 🏆</string>
+    <string name="splash_authority">Sports Authority of India</string>
 </resources>

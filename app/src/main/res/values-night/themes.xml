@@ -1,7 +1,46 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+
+    <!-- Base Dark Theme -->
     <style name="Base.Theme.SIHdemo" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your dark theme here. -->
-        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/sports_primary_dark</item>
+        <item name="colorOnPrimary">@color/black</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/sports_secondary_dark</item>
+        <item name="colorOnSecondary">@color/black</item>
+
+        <!-- Background colors -->
+        <item name="android:windowBackground">@color/sports_background_dark</item>
+        <item name="colorSurface">@color/sports_surface_dark</item>
+        <item name="colorOnSurface">@color/sports_text_primary_dark</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/sports_surface_dark</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">@color/sports_surface_dark</item>
+        <item name="android:windowLightNavigationBar">false</item>
+    </style>
+
+    <!-- Main Dark Theme -->
+    <style name="Theme.SIHdemo" parent="Base.Theme.SIHdemo" />
+
+    <!-- Dark Splash Screen Theme -->
+    <style name="Theme.SIHdemo.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background_dark</item>
+        <item name="android:statusBarColor">@color/sports_surface_dark</item>
+        <item name="android:navigationBarColor">@color/sports_surface_dark</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <!-- Override styles for dark theme -->
+    <style name="SportsCardTitle">
+        <item name="android:textColor">@color/sports_text_primary_dark</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-black</item>
     </style>
 </resources>

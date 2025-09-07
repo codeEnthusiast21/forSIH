@@ -1,9 +1,63 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+
+    <!-- Base Light Theme -->
     <style name="Base.Theme.SIHdemo" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Customize your light theme here. -->
-        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+        <!-- Primary brand color -->
+        <item name="colorPrimary">@color/sports_primary_light</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Secondary brand color -->
+        <item name="colorSecondary">@color/sports_secondary_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Background colors -->
+        <item name="android:windowBackground">@color/sports_background_light</item>
+        <item name="colorSurface">@color/sports_surface_light</item>
+        <item name="colorOnSurface">@color/sports_text_primary_light</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/sports_primary_variant_light</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+        <!-- Navigation bar -->
+        <item name="android:navigationBarColor">@color/sports_surface_light</item>
+        <item name="android:windowLightNavigationBar">true</item>
     </style>
 
+    <!-- Main Light Theme -->
     <style name="Theme.SIHdemo" parent="Base.Theme.SIHdemo" />
+
+    <!-- Splash Screen Theme -->
+    <style name="Theme.SIHdemo.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@drawable/splash_background</item>
+        <item name="android:statusBarColor">@color/sports_primary_variant_light</item>
+        <item name="android:navigationBarColor">@color/sports_primary_variant_light</item>
+        <item name="android:windowFullscreen">false</item>
+        <item name="android:windowDrawsSystemBarBackgrounds">true</item>
+    </style>
+
+    <!-- Custom Styles -->
+    <style name="ToolbarTitleStyle" parent="TextAppearance.Material3.ActionBar.Title">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="android:letterSpacing">0.05</item>
+        <item name="android:textColor">@color/white</item>
+    </style>
+
+    <style name="SportsCardTitle">
+        <item name="android:textColor">@color/sports_text_primary_light</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+    </style>
+
+    <style name="SportsButtonPrimary" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@color/sports_primary_light</item>
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:fontFamily">sans-serif-black</item>
+        <item name="cornerRadius">12dp</item>
+        <item name="android:elevation">4dp</item>
+    </style>
 </resources>
